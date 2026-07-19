@@ -233,20 +233,19 @@ Please get back to me. Thank you!`;
               </div>
             </div>
 
-            {/* Google Map Placeholder */}
-            <div className="relative h-60 rounded-card overflow-hidden border border-accent-gold-muted/10 bg-bg-elevated flex flex-col items-center justify-center text-center p-6">
-              <svg className="w-12 h-12 text-accent-gold-muted/40 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
-              </svg>
-              <h4 className="font-display text-text-primary text-lg font-bold">Interactive Studio Map</h4>
-              <p className="font-body text-text-muted text-xs uppercase tracking-widest mt-1">
-                {siteConfig.studioHours}
-              </p>
-              <div className="absolute inset-0 bg-bg-elevated/70 backdrop-blur-[1px] flex items-center justify-center border border-accent-gold-muted/20">
-                <span className="font-body text-xs text-text-secondary uppercase tracking-widest bg-bg-primary px-3 py-1.5 rounded-full border border-accent-gold-muted/15">
-                  [PLACEHOLDER: Studio Map Embed]
-                </span>
-              </div>
+            {/* Google Map Embed */}
+            <div className="relative h-60 rounded-card overflow-hidden border border-accent-gold-muted/10 bg-bg-elevated">
+              <iframe
+                title="Studio Location Map"
+                src="https://maps.google.com/maps?q=16.5540301,81.7833688&z=15&output=embed"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen={false}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="w-full h-full grayscale invert-[0.9] opacity-80 hover:grayscale-0 hover:invert-0 hover:opacity-100 transition-all duration-500"
+              />
             </div>
           </motion.div>
         </div>
