@@ -234,18 +234,26 @@ Please get back to me. Thank you!`;
             </div>
 
             {/* Google Map Embed */}
-            <div className="relative h-60 rounded-card overflow-hidden border border-accent-gold-muted/10 bg-bg-elevated">
+            <div className="relative h-60 rounded-card overflow-hidden border border-accent-gold-muted/10">
               <iframe
-                title="Studio Location Map"
-                src="https://maps.google.com/maps?q=16.5540301,81.7833688&z=15&output=embed"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15329.234!2d81.5!3d16.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zR3VtbWFsdXJ1LCBQT2R1cnUgTWFuZGFsLCBXZXN0IEdvZGF2YXJp!5e0!3m2!1sen!2sin!4v1!5m2!1sen!2sin&q=Gummaluru,Poduru+Mandal,West+Godavari,Andhra+Pradesh"
                 width="100%"
                 height="100%"
-                style={{ border: 0 }}
-                allowFullScreen={false}
+                style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg)' }}
+                allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="w-full h-full grayscale invert-[0.9] opacity-80 hover:grayscale-0 hover:invert-0 hover:opacity-100 transition-all duration-500"
+                title="Abhi Photography Studio Location — Gummaluru, West Godavari"
               />
+              {/* Clickable overlay to open full Google Maps link */}
+              <a
+                href="https://maps.app.goo.gl/y4hbgqaZNBwHgmB19"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="absolute bottom-2 right-2 bg-bg-primary/80 backdrop-blur-sm text-accent-gold text-[10px] font-body uppercase tracking-widest px-2.5 py-1 rounded-full border border-accent-gold-muted/20 hover:border-accent-gold/50 transition-colors duration-200"
+              >
+                Open in Maps ↗
+              </a>
             </div>
           </motion.div>
         </div>

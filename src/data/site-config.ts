@@ -5,8 +5,8 @@ export const siteConfig = {
   email: "abhiproductions49@gmail.com",
   whatsappNumber: "919441740855",
   whatsappDefaultMessage: "Hi! I'd like to enquire about a photoshoot.",
-  studioAddress: "Gummaluru, Poduru Mandalam, West Godavari District, Andhra Pradesh",
-  studioHours: "Open Daily: 9:00 AM - 8:00 PM",
+  studioAddress: "Gummaluru, Poduru Mandal, West Godavari Dt., Andhra Pradesh",
+  studioHours: "[PLACEHOLDER: Business Hours]",
   aboutText:
     "[PLACEHOLDER: About Abhi Photography — your story, your passion, your journey in photography. This text will be replaced with the real studio story.]",
   social: {
