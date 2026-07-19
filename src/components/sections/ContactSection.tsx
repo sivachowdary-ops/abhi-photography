@@ -236,7 +236,7 @@ Please get back to me. Thank you!`;
             {/* Google Map Embed */}
             <div className="relative h-60 rounded-card overflow-hidden border border-accent-gold-muted/10">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15329.234!2d81.5!3d16.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zR3VtbWFsdXJ1LCBQT2R1cnUgTWFuZGFsLCBXZXN0IEdvZGF2YXJp!5e0!3m2!1sen!2sin!4v1!5m2!1sen!2sin&q=Gummaluru,Poduru+Mandal,West+Godavari,Andhra+Pradesh"
+                src="https://maps.google.com/maps?q=16.5539403,81.7835796&z=17&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg)' }}
